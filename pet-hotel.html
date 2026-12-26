@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CanineCat Pet Hotel | Hospedagem para cães e gatos</title>
+  <meta name="description" content="Hospedagem para cães e gatos, com passeio, brincadeira e notícias todos os dias.">
+  <link rel="icon" type="image/png" href="logo-caninecat.png">
+  <style>
+    :root {
+      --fundo: #faf3e7;
+      --cartao: #ffffff;
+      --texto: #2d2d2d;
+      --suave: #6c757d;
+      --linha: #dee2e6;
+      --destaque: #e88c1e;
+      --destaque-suave: #fdf1e1;
+      --sombra: 0 8px 28px rgba(0, 0, 0, 0.06);
+      --titulo: ui-rounded, "Arial Rounded MT Bold", "Nunito", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.6; }
+    h1, h2, h3, .marca { font-family: var(--titulo); line-height: 1.15; text-wrap: balance; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); margin-bottom: 2rem; }
+    p { color: var(--suave); }
+    a:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
+    .conteudo { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+    section { padding: 4.5rem 0; }
+
+    /* Topo */
+    .topo { background: var(--cartao); border-top: 6px solid var(--destaque); box-shadow: var(--sombra); }
+    .topo a { color: var(--texto); }
+    .barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+    .marca { display: flex; align-items: center; gap: 0.75rem; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+    .marca img { width: 80px; height: auto; flex: none; }
+    .barra nav { display: flex; gap: 1.5rem; }
+    .barra nav a { text-decoration: none; padding: 0.5rem 0; }
+    .barra nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; padding-top: 3rem; padding-bottom: 5rem; }
+    .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); margin-bottom: 1.25rem; }
+    .hero p { font-size: 1.125rem; max-width: 32rem; }
+    .topo .botao, .botao { display: inline-block; margin-top: 2rem; padding: 0.9rem 1.75rem; background: var(--destaque); color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .botao:hover { filter: brightness(1.07); }
+
+    /* Aviso de porta */
+    .aviso { justify-self: center; width: 230px; padding: 1.75rem 1.5rem 2rem; background: var(--destaque-suave); border: 2px solid var(--destaque); border-radius: 16px; text-align: center; transform: rotate(5deg); transform-origin: 50% 70px; }
+    .aviso .furo { width: 92px; height: 92px; margin: 0 auto 1.5rem; border-radius: 50%; background: var(--cartao); border: 2px solid var(--destaque); }
+    .aviso strong { display: block; font-family: var(--titulo); font-size: 1.6rem; line-height: 1.15; }
+    .aviso .rosto { display: block; font-size: 3.5rem; line-height: 1.3; }
+    .aviso span { color: var(--texto); }
+
+    /* Cuidados */
+    .cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .cartao { background: var(--cartao); padding: 1.75rem; border-radius: 16px; box-shadow: var(--sombra); }
+    .cartao .icone { font-size: 2rem; line-height: 1; margin-bottom: 1rem; }
+    .cartao h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+
+    /* Rotina */
+    .rotina { background: var(--cartao); }
+    .rotina ol { list-style: none; }
+    .rotina li { display: grid; grid-template-columns: 5rem 1fr; gap: 1.5rem; padding: 1.1rem 0; border-top: 1px solid var(--linha); }
+    .rotina time { font-family: var(--titulo); font-size: 1.25rem; font-weight: 700; color: var(--destaque); font-variant-numeric: tabular-nums; }
+    .rotina h3 { font-size: 1.125rem; margin-bottom: 0.2rem; }
+
+    /* Reserva */
+    .reserva { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .reserva h2 { margin-bottom: 1rem; }
+    .reserva ul { padding-left: 1.25rem; color: var(--suave); }
+    .reserva li { margin-bottom: 0.4rem; }
+
+    footer { padding: 2rem 0; border-top: 1px solid var(--linha); font-size: 0.9rem; }
+
+    @media (max-width: 720px) {
+      section { padding: 3.5rem 0; }
+      .hero, .reserva { grid-template-columns: 1fr; }
+      .hero { padding-top: 1.5rem; padding-bottom: 3.5rem; }
+      .barra nav a:not(:last-child) { display: none; }
+      .rotina li { grid-template-columns: 4rem 1fr; gap: 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="conteudo barra">
+      <a class="marca" href="#"><img src="logo-caninecat.png" alt="" width="80" height="72">CanineCat Pet Hotel</a>
+      <nav aria-label="Principal">
+        <a href="#cuidados">Cuidados</a>
+        <a href="#rotina">Rotina</a>
+        <a href="#reserva">Reservar</a>
+      </nav>
+    </div>
+    <div class="conteudo hero">
+      <div>
+        <h1>Você viaja. Seu pet também tira férias.</h1>
+        <p>Hospedagem para cães e gatos, com passeio, brincadeira e notícias todos os dias até você voltar.</p>
+        <a class="botao" href="#reserva">Reservar uma estadia</a>
+      </div>
+      <div class="aviso">
+        <div class="furo"></div>
+        <strong>Não perturbe</strong>
+        <span class="rosto" aria-hidden="true">&#128054;</span>
+        <span>Soneca em andamento</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="cuidados">
+      <div class="conteudo">
+        <h2>O que está incluído na estadia</h2>
+        <div class="cartoes">
+          <article class="cartao">
+            <div class="icone" aria-hidden="true">&#128719;&#65039;</div>
+            <h3>Quarto confortável</h3>
+            <p>Um cantinho limpo e tranquilo, com espaço para a caminha e o brinquedo de casa.</p>
+          </article>
+          <article class="cartao">
+            <div class="icone" aria-hidden="true">&#127934;</div>
+            <h3>Passeio e brincadeira</h3>
+            <p>Atividades todos os dias, no ritmo e no temperamento de cada hóspede.</p>
+          </article>
+          <article class="cartao">
+            <div class="icone" aria-hidden="true">&#128247;</div>
+            <h3>Fotos diárias</h3>
+            <p>Você recebe fotos e um resumo do dia pelo WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rotina" class="rotina">
+      <div class="conteudo">
+        <h2>Um dia no hotel</h2>
+        <ol>
+          <li><time datetime="07:30">7h30</time><div><h3>Café da manhã</h3><p>A mesma ração e a mesma porção que ele come em casa.</p></div></li>
+          <li><time datetime="09:00">9h</time><div><h3>Passeio da manhã</h3><p>Caminhada para os cães, arranhador e varinha para os gatos.</p></div></li>
+          <li><time datetime="13:00">13h</time><div><h3>Soneca</h3><p>Luz baixa e silêncio nos quartos.</p></div></li>
+          <li><time datetime="16:00">16h</time><div><h3>Hora de brincar</h3><p>E de tirar a foto que vai para você.</p></div></li>
+          <li><time datetime="19:00">19h</time><div><h3>Jantar e boa noite</h3><p>Última refeição, carinho e cama.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="reserva">
+      <div class="conteudo reserva">
+        <div>
+          <h2>Reserve pelo WhatsApp</h2>
+          <p>Conte as datas da viagem, o nome e a idade do seu pet. Respondemos com a disponibilidade e o valor.</p>
+          <!-- TROCAR: número real no formato 55 + DDD + telefone, só dígitos -->
+          <a class="botao" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20reservar%20uma%20estadia%20para%20o%20meu%20pet.">Chamar no WhatsApp</a>
+        </div>
+        <div>
+          <h2>O que trazer</h2>
+          <ul>
+            <li>Carteira de vacinação em dia</li>
+            <li>Ração suficiente para a estadia</li>
+            <li>Remédios, com a receita e os horários</li>
+            <li>Um objeto com cheiro de casa</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="conteudo"><p>CanineCat Pet Hotel &middot; Hospedagem para cães e gatos</p></div>
+  </footer>
+</body>
+</html>

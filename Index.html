@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Jornada com Claude</title>
+  <style>
+    :root { --fundo: #faf7f2; --texto: #2b2622; --suave: #6b625a; --destaque: #b4532f; --cartao: #ffffff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.6; }
+    section, footer { padding: 4rem 1.5rem; text-align: center; }
+    .conteudo { max-width: 960px; margin: 0 auto; }
+    .hero { padding-top: 6rem; padding-bottom: 6rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.2; margin-bottom: 1rem; }
+    h2 { font-size: 1.75rem; margin-bottom: 2rem; }
+    p { color: var(--suave); }
+    .botao { display: inline-block; margin-top: 2rem; padding: 0.85rem 2rem; background: var(--destaque); color: #fff; border-radius: 999px; text-decoration: none; font-weight: 600; }
+    .botao:hover, .botao:focus-visible { filter: brightness(1.1); }
+    .cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .cartao { background: var(--cartao); padding: 2rem; border-radius: 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); }
+    .cartao h3 { margin-bottom: 0.5rem; }
+    footer { padding-top: 2rem; padding-bottom: 2rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="conteudo">
+        <h1>&#127919; Minha Jornada com Claude</h1>
+        <p>Acompanhe o que estou aprendendo e construindo, um projeto de cada vez.</p>
+        <a class="botao" href="#aprendizados">Conhecer a jornada</a>
+      </div>
+    </section>
+
+    <section id="aprendizados">
+      <div class="conteudo">
+        <h2>O que vou explorar</h2>
+        <div class="cartoes">
+          <article class="cartao">
+            <h3>&#128172; Conversar</h3>
+            <p>Fazer boas perguntas e explicar com clareza o que preciso.</p>
+          </article>
+          <article class="cartao">
+            <h3>&#128736;&#65039; Construir</h3>
+            <p>Transformar ideias em páginas e programas que funcionam.</p>
+          </article>
+          <article class="cartao">
+            <h3>&#128200; Evoluir</h3>
+            <p>Revisar, testar e melhorar cada projeto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Minha Jornada com Claude &middot; Projeto 1</p>
+  </footer>
+</body>
+</html>

@@ -1,4 +1,4 @@
-# Projeto 1: Landing pages estáticas
+# Projeto 1: Landing pages estáticas (Jornada e Pet Hotel)
 
 Projeto de curso do Claude Code com duas landing pages independentes, escritas em português do Brasil e feitas apenas com HTML e CSS.
 

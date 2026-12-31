@@ -36,5 +36,26 @@ Nas duas páginas:
 - `logo-caninecat.png` é usado no cabeçalho e como favicon.
 - O número do WhatsApp (`5500000000000`) é um exemplo, marcado com o comentário `TROCAR`.
 - Em telas de até 720px, o menu mostra apenas o último link.
+- Contraste: para texto laranja em fundo claro, use `--destaque-texto`; `--destaque` fica para fundos e bordas.
+
+## Ambiente do Claude Code (`.claude/`)
+
+Os hooks, registrados em `.claude/settings.json`, exigem `node` (as páginas continuam sem dependências):
+
+- `SessionStart` (`hooks/init.js`): informa data, branch e último commit.
+- `Stop` (`hooks/session-stop.js`): bloqueia o primeiro encerramento para pedir uma revisão do que foi feito.
+
+O subagente `revisor-de-codigo` (`agents/revisor-code.md`) revisa o código sem modificar arquivos; use-o depois de escrever ou alterar código.
 
 A pasta fica em um disco externo, onde o macOS pode criar arquivos `._*` de metadados; ignore-os.
+
+
+## Git Commits
+NEVER run git commit directly. Always use the commit skill for every git commit in this project, regardless of how the user requested it.
+This applies to:
+
+Explicit requests: "faz o commit", "commita", "commit das mudanças"
+Implicit requests: "salva", "finaliza a feature", "pode subir"
+Any situation where you would naturally run git commit
+
+The commit skill enforces Conventional Commits specification and ensures consistent commit history across the project.

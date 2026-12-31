@@ -11,9 +11,10 @@
       --fundo: #faf3e7;
       --cartao: #ffffff;
       --texto: #2d2d2d;
-      --suave: #6c757d;
+      --suave: #5c636a;
       --linha: #dee2e6;
       --destaque: #e88c1e;
+      --destaque-texto: #a35a00;
       --destaque-suave: #fdf1e1;
       --sombra: 0 8px 28px rgba(0, 0, 0, 0.06);
       --titulo: ui-rounded, "Arial Rounded MT Bold", "Nunito", system-ui, sans-serif;
@@ -40,7 +41,7 @@
     .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; padding-top: 3rem; padding-bottom: 5rem; }
     .hero h1 { font-size: clamp(2.25rem, 6vw, 3.75rem); margin-bottom: 1.25rem; }
     .hero p { font-size: 1.125rem; max-width: 32rem; }
-    .topo .botao, .botao { display: inline-block; margin-top: 2rem; padding: 0.9rem 1.75rem; background: var(--destaque); color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .topo .botao, .botao { display: inline-block; margin-top: 2rem; padding: 0.9rem 1.75rem; background: var(--destaque); color: var(--texto); border-radius: 8px; text-decoration: none; font-weight: 700; }
     .botao:hover { filter: brightness(1.07); }
 
     /* Aviso de porta */
@@ -60,7 +61,7 @@
     .rotina { background: var(--cartao); }
     .rotina ol { list-style: none; }
     .rotina li { display: grid; grid-template-columns: 5rem 1fr; gap: 1.5rem; padding: 1.1rem 0; border-top: 1px solid var(--linha); }
-    .rotina time { font-family: var(--titulo); font-size: 1.25rem; font-weight: 700; color: var(--destaque); font-variant-numeric: tabular-nums; }
+    .rotina time { font-family: var(--titulo); font-size: 1.25rem; font-weight: 700; color: var(--destaque-texto); font-variant-numeric: tabular-nums; }
     .rotina h3 { font-size: 1.125rem; margin-bottom: 0.2rem; }
 
     /* Reserva */

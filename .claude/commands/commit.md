@@ -5,11 +5,11 @@ allowed-tools: Bash(git *)
 
 # Criar Commit Semântico
 
-Analise as mudanças staged `git diff --staged`e crie um commit seguindo Conventional Comits.
+Analise as mudanças staged `git diff --staged`e crie um commit seguindo Conventional Commits.
 
 # Regras
 - Prefixo: `feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `style`
-- Formato: `tipo(escopo): descrição curta en inglês`
+- Formato: `tipo(escopo): descrição curta em inglês`
 - Máximo 72 caracteres na primeira linha
 - - Se tiver argumento ($ARGUMENTS), use como contexto extra
 ## O que fazer

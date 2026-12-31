@@ -48,3 +48,14 @@ Os hooks, registrados em `.claude/settings.json`, exigem `node` (as páginas con
 O subagente `revisor-de-codigo` (`agents/revisor-code.md`) revisa o código sem modificar arquivos; use-o depois de escrever ou alterar código.
 
 A pasta fica em um disco externo, onde o macOS pode criar arquivos `._*` de metadados; ignore-os.
+
+
+## Git Commits
+NEVER run git commit directly. Always use the commit skill for every git commit in this project, regardless of how the user requested it.
+This applies to:
+
+Explicit requests: "faz o commit", "commita", "commit das mudanças"
+Implicit requests: "salva", "finaliza a feature", "pode subir"
+Any situation where you would naturally run git commit
+
+The commit skill enforces Conventional Commits specification and ensures consistent commit history across the project.
